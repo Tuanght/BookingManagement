@@ -1,0 +1,19 @@
+2025-12-08 15:58:15.664 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/BookingManagement/writeDataReport
+2025-12-08 15:58:15.765 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Nguyễn Minh Tuấn
+2025-12-08 15:58:15.766 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TuanNM148_BookingManagement
+2025-12-08 15:58:15.766 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = tn989 - Tuan
+2025-12-08 15:58:15.768 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-12-08 15:58:15.768 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.88.51.63
+2025-12-08 15:58:15.768 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.2.0
+2025-12-08 15:58:16.157 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-12-08 15:58:16.157 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/writeDataReport
+2025-12-08 15:58:16.225 DEBUG testcase.writeDataReport                 - 1: excel = new common.ExcelHelpers()
+2025-12-08 15:58:16.234 DEBUG testcase.writeDataReport                 - 2: Thread.sleep(5000)
+2025-12-08 15:58:21.249 DEBUG testcase.writeDataReport                 - 3: excel.createTempleteReport("Resources/File/TestSuiteReport.xlsx", "TestSuite Report")
+2025-12-08 15:58:21.705 DEBUG testcase.writeDataReport                 - 4: excel.writeDataReportIntoExcel()
+2025-12-08 15:58:21.920 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/BookingManagement/writeDataReport
+[INFO] Test Suite kết thúc. Bắt đầu chạy background report...
+[INFO] Background report đang chạy trong nền...
+2025-12-08 15:58:21.974 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-12-08 15:58:21.974 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/BookingManagement/writeDataReport
+2025-12-08 15:58:21.974 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

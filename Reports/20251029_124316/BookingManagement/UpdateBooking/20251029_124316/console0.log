@@ -1,0 +1,357 @@
+2025-10-29 12:43:18.776 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/BookingManagement/UpdateBooking
+2025-10-29 12:43:18.865 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Nguyễn Minh Tuấn
+2025-10-29 12:43:18.867 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TuanNM148_BookingManagement
+2025-10-29 12:43:18.867 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = tn989 - Tuan
+2025-10-29 12:43:18.867 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-10-29 12:43:18.867 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.88.51.59
+2025-10-29 12:43:18.867 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.2.0
+2025-10-29 12:43:19.270 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-10-29 12:43:19.270 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:19.335 INFO  c.k.katalon.core.main.TestCaseExecutor   - TestCase = Successfully with all optional fields and required fileds
+2025-10-29 12:43:19.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - firstName = John
+2025-10-29 12:43:19.337 INFO  c.k.katalon.core.main.TestCaseExecutor   - lastName = Doe
+2025-10-29 12:43:19.338 INFO  c.k.katalon.core.main.TestCaseExecutor   - totalPrice = 2000
+2025-10-29 12:43:19.338 INFO  c.k.katalon.core.main.TestCaseExecutor   - depositPaid = true
+2025-10-29 12:43:19.339 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkIn = 2025-10-20
+2025-10-29 12:43:19.339 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkOut = 2025-10-21
+2025-10-29 12:43:19.340 INFO  c.k.katalon.core.main.TestCaseExecutor   - additionalNeeds = Breakfast
+2025-10-29 12:43:19.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - ENDPOINT = /booking
+2025-10-29 12:43:19.342 INFO  c.k.katalon.core.main.TestCaseExecutor   - Flat = OK
+2025-10-29 12:43:19.343 INFO  c.k.katalon.core.main.TestCaseExecutor   - ObjectRepo = BoM/BoM
+2025-10-29 12:43:19.343 INFO  c.k.katalon.core.main.TestCaseExecutor   - AUTHEN = e397d00983d1ece
+2025-10-29 12:43:19.357 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SchemaFile = Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json
+2025-10-29 12:43:19.502 DEBUG testcase.UpdateBooking                   - 1: common = new common.Common()
+2025-10-29 12:43:19.509 DEBUG testcase.UpdateBooking                   - 2: preconditionId = common.precondition()
+2025-10-29 12:43:21.249 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_0.har
+2025-10-29 12:43:21.358 INFO  c.k.k.core.main.WSVerificationExecutor   - --------------------
+2025-10-29 12:43:21.359 INFO  c.k.k.core.main.WSVerificationExecutor   - START Verification
+2025-10-29 12:43:21.381 DEBUG testcase.BoM                             - 1: request = getInstance().getCurrentRequest()
+2025-10-29 12:43:21.382 DEBUG testcase.BoM                             - 2: response = getInstance().getCurrentResponse()
+2025-10-29 12:43:21.385 INFO  c.k.k.core.main.WSVerificationExecutor   - END Verification
+2025-10-29 12:43:21.700 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_1.har
+2025-10-29 12:43:21.806 DEBUG testcase.UpdateBooking                   - 3: requestBody = ["firstName":common.convertExcelValue(firstName), "lastName":common.convertExcelValue(lastName), "totalPrice":common.convertExcelValue(totalPrice), ... ]
+2025-10-29 12:43:21.813 DEBUG testcase.UpdateBooking                   - 4: requestObj = findTestObject(ObjectRepo, ["BASEURL":BASEURL, "ENDPOINT":ENDPOINT + "/" + preconditionId, "AUTHEN":AUTHEN, "requestBody":common.createJson(requestBody)])
+2025-10-29 12:43:21.820 DEBUG testcase.UpdateBooking                   - 5: response = sendRequest(requestObj)
+2025-10-29 12:43:22.074 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_2.har
+2025-10-29 12:43:22.076 DEBUG testcase.UpdateBooking                   - 6: logInfo("
+URL: " + BASEURL + ENDPOINT + "
+Testcase: " + TestCase + "
+Request body: " + getBodyContent().getText() + "
+Response: " + response.getResponseText())
+2025-10-29 12:43:22.083 INFO  com.kms.katalon.core.util.KeywordUtil    - 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: Successfully with all optional fields and required fileds
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 2000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: Forbidden
+2025-10-29 12:43:22.083 DEBUG testcase.UpdateBooking                   - 7: common.verifyStatusCode(Flat.toString(), response, SchemaFile)
+2025-10-29 12:43:22.095 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Expected status code is '200' but actual status code is '403'
+2025-10-29 12:43:22.099 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-10-29 12:43:22.101 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/BookingManagement/UpdateBooking FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+2025-10-29 12:43:22.103 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:22.117 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-10-29 12:43:22.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:22.125 INFO  c.k.katalon.core.main.TestCaseExecutor   - TestCase = Successfully with depositPaid = true
+2025-10-29 12:43:22.126 INFO  c.k.katalon.core.main.TestCaseExecutor   - firstName = John
+2025-10-29 12:43:22.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - lastName = Doe
+2025-10-29 12:43:22.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - totalPrice = 1000
+2025-10-29 12:43:22.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - depositPaid = true
+2025-10-29 12:43:22.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkIn = 2025-10-20
+2025-10-29 12:43:22.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkOut = 2025-10-21
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - additionalNeeds = Breakfast
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - ENDPOINT = /booking
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - Flat = OK
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - ObjectRepo = BoM/BoM
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - AUTHEN = e397d00983d1ece
+2025-10-29 12:43:22.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SchemaFile = Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json
+2025-10-29 12:43:22.132 DEBUG testcase.UpdateBooking                   - 1: common = new common.Common()
+2025-10-29 12:43:22.134 DEBUG testcase.UpdateBooking                   - 2: preconditionId = common.precondition()
+2025-10-29 12:43:22.410 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_3.har
+2025-10-29 12:43:22.468 INFO  c.k.k.core.main.WSVerificationExecutor   - --------------------
+2025-10-29 12:43:22.468 INFO  c.k.k.core.main.WSVerificationExecutor   - START Verification
+2025-10-29 12:43:22.469 DEBUG testcase.BoM                             - 1: request = getInstance().getCurrentRequest()
+2025-10-29 12:43:22.469 DEBUG testcase.BoM                             - 2: response = getInstance().getCurrentResponse()
+2025-10-29 12:43:22.470 INFO  c.k.k.core.main.WSVerificationExecutor   - END Verification
+2025-10-29 12:43:22.731 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_4.har
+2025-10-29 12:43:22.813 DEBUG testcase.UpdateBooking                   - 3: requestBody = ["firstName":common.convertExcelValue(firstName), "lastName":common.convertExcelValue(lastName), "totalPrice":common.convertExcelValue(totalPrice), ... ]
+2025-10-29 12:43:22.814 DEBUG testcase.UpdateBooking                   - 4: requestObj = findTestObject(ObjectRepo, ["BASEURL":BASEURL, "ENDPOINT":ENDPOINT + "/" + preconditionId, "AUTHEN":AUTHEN, "requestBody":common.createJson(requestBody)])
+2025-10-29 12:43:22.818 DEBUG testcase.UpdateBooking                   - 5: response = sendRequest(requestObj)
+2025-10-29 12:43:23.074 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_5.har
+2025-10-29 12:43:23.076 DEBUG testcase.UpdateBooking                   - 6: logInfo("
+URL: " + BASEURL + ENDPOINT + "
+Testcase: " + TestCase + "
+Request body: " + getBodyContent().getText() + "
+Response: " + response.getResponseText())
+2025-10-29 12:43:23.076 INFO  com.kms.katalon.core.util.KeywordUtil    - 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: Successfully with depositPaid = true
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 1000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: Forbidden
+2025-10-29 12:43:23.076 DEBUG testcase.UpdateBooking                   - 7: common.verifyStatusCode(Flat.toString(), response, SchemaFile)
+2025-10-29 12:43:23.079 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Expected status code is '200' but actual status code is '403'
+2025-10-29 12:43:23.080 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-10-29 12:43:23.082 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/BookingManagement/UpdateBooking FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+2025-10-29 12:43:23.083 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:23.096 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-10-29 12:43:23.096 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - TestCase = Successfully with depositPaid = false
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - firstName = John
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - lastName = Doe
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - totalPrice = 1000
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - depositPaid = false
+2025-10-29 12:43:23.104 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkIn = 2025-10-20
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkOut = 2025-10-21
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - additionalNeeds = Breakfast
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - ENDPOINT = /booking
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - Flat = OK
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - ObjectRepo = BoM/BoM
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - AUTHEN = e397d00983d1ece
+2025-10-29 12:43:23.105 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SchemaFile = Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json
+2025-10-29 12:43:23.108 DEBUG testcase.UpdateBooking                   - 1: common = new common.Common()
+2025-10-29 12:43:23.109 DEBUG testcase.UpdateBooking                   - 2: preconditionId = common.precondition()
+2025-10-29 12:43:23.383 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_6.har
+2025-10-29 12:43:23.447 INFO  c.k.k.core.main.WSVerificationExecutor   - --------------------
+2025-10-29 12:43:23.447 INFO  c.k.k.core.main.WSVerificationExecutor   - START Verification
+2025-10-29 12:43:23.447 DEBUG testcase.BoM                             - 1: request = getInstance().getCurrentRequest()
+2025-10-29 12:43:23.447 DEBUG testcase.BoM                             - 2: response = getInstance().getCurrentResponse()
+2025-10-29 12:43:23.449 INFO  c.k.k.core.main.WSVerificationExecutor   - END Verification
+2025-10-29 12:43:23.740 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_7.har
+2025-10-29 12:43:23.817 DEBUG testcase.UpdateBooking                   - 3: requestBody = ["firstName":common.convertExcelValue(firstName), "lastName":common.convertExcelValue(lastName), "totalPrice":common.convertExcelValue(totalPrice), ... ]
+2025-10-29 12:43:23.818 DEBUG testcase.UpdateBooking                   - 4: requestObj = findTestObject(ObjectRepo, ["BASEURL":BASEURL, "ENDPOINT":ENDPOINT + "/" + preconditionId, "AUTHEN":AUTHEN, "requestBody":common.createJson(requestBody)])
+2025-10-29 12:43:23.823 DEBUG testcase.UpdateBooking                   - 5: response = sendRequest(requestObj)
+2025-10-29 12:43:24.090 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251029_124316\BookingManagement\UpdateBooking\20251029_124316\requests\main\BoM_8.har
+2025-10-29 12:43:24.091 DEBUG testcase.UpdateBooking                   - 6: logInfo("
+URL: " + BASEURL + ENDPOINT + "
+Testcase: " + TestCase + "
+Request body: " + getBodyContent().getText() + "
+Response: " + response.getResponseText())
+2025-10-29 12:43:24.092 INFO  com.kms.katalon.core.util.KeywordUtil    - 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: Successfully with depositPaid = false
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 1000,
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: Forbidden
+2025-10-29 12:43:24.092 DEBUG testcase.UpdateBooking                   - 7: common.verifyStatusCode(Flat.toString(), response, SchemaFile)
+2025-10-29 12:43:24.093 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Expected status code is '200' but actual status code is '403'
+2025-10-29 12:43:24.094 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-10-29 12:43:24.095 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/BookingManagement/UpdateBooking FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '200' but actual status code is '403'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:79)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:347)
+	at common.Common.verifyStatusCode(Common.groovy:60)
+	at UpdateBooking.run(UpdateBooking:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1761716596400.run(TempTestSuite1761716596400.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+2025-10-29 12:43:24.096 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:24.111 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-10-29 12:43:24.111 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/UpdateBooking
+2025-10-29 12:43:24.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - TestCase = Successfully with all required fields are empty
+2025-10-29 12:43:24.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - firstName = N/A
+2025-10-29 12:43:24.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - lastName = N/A
+2025-10-29 12:43:24.118 INFO  c.k.katalon.core.main.TestCaseExecutor   - totalPrice = N/A
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - depositPaid = N/A
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkIn = N/A
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkOut = N/A
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - additionalNeeds = N/A
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - ENDPOINT = /booking
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - Flat = OK
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - ObjectRepo = BoM/BoM
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - AUTHEN = e397d00983d1ece
+2025-10-29 12:43:24.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SchemaFile = Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json
+2025-10-29 12:43:24.121 DEBUG testcase.UpdateBooking                   - 1: common = new common.Common()
+2025-10-29 12:43:24.121 DEBUG testcase.UpdateBooking                   - 2: preconditionId = common.precondition()

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="writeDataReport" time="6.894" tests="1" failures="0" errors="0">
+   <testsuite name="writeDataReport" tests="1" failures="0" errors="0" time="6.894" skipped="0" timestamp="2025-12-08T08:26:42.172Z" hostname="tn989 - Tuan" id="Test Suites/BookingManagement/writeDataReport">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_152307\\BookingManagement\\writeDataReport\\20251208_152310"/>
+         <property name="logFiles" value="D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_152307\\BookingManagement\\writeDataReport\\20251208_152310\\console0.log, D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_152307\\BookingManagement\\writeDataReport\\20251208_152310\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="userFullName" value="Nguyễn Minh Tuấn"/>
+         <property name="hostName" value="tn989 - Tuan"/>
+         <property name="hostAddress" value="10.88.51.63"/>
+         <property name="projectName" value="TuanNM148_BookingManagement"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.2.0"/>
+      </properties>
+      <testcase name="Test Cases/BookingManagement/writeDataReport" time="6.201" classname="Test Cases/BookingManagement/writeDataReport" status="PASSED">
+         <system-out><![CDATA[08-12-2025T15:26:42 - [TEST_CASE][PASSED] - Test Cases/BookingManagement/writeDataReport: Test Cases/BookingManagement/writeDataReport
+
+08-12-2025T15:26:42 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+08-12-2025T15:26:42 - [TEST_STEP][PASSED] - flatValue = getTestCaseVariables().get("Flat"): null
+
+08-12-2025T15:26:42 - [TEST_STEP][PASSED] - if (flatValue != null && trim().equals("Skip")): null
+
+08-12-2025T15:26:42 - [TEST_STEP][PASSED] - excel = new common.ExcelHelpers(): null
+
+08-12-2025T15:26:43 - [TEST_STEP][PASSED] - Thread.sleep(5000): null
+
+08-12-2025T15:26:48 - [TEST_STEP][PASSED] - excel.createTempleteReport("Resources/File/TestSuiteReport.xlsx", "TestSuite Report"): null
+
+08-12-2025T15:26:48 - [TEST_STEP][PASSED] - excel.writeDataReportIntoExcel(): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[08-12-2025T15:26:42 - [TEST_SUITE][PASSED] - writeDataReport: null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - Start listener action : afterTL: null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - println("[INFO] Test Suite kết thúc. Bắt đầu chạy background report..."): null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - PROJECT_SCRIPT = "D:\Wordplace\Katalon\TuanNM148_BookingManagement\Include\scripts\groovy": null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - script = PROJECT_SCRIPT + "\ExcelHelpers.groovy": null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - cmd = ["java", "-cp", groovy $PROJECT_SCRIPT, "org.codehaus.groovy.tools.GroovyStarter", "--main", "groovy.ui.GroovyMain", script]: null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - getRuntime().exec(cmd): null
+
+08-12-2025T15:26:49 - [TEST_STEP][PASSED] - println("[INFO] Background report đang chạy trong nền..."): null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

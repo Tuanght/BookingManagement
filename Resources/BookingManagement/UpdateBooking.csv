@@ -1,0 +1,34 @@
+﻿ID,TestCase,firstName,lastName,totalPrice,depositPaid,checkIn,checkOut,additionalNeeds,AUTHEN,ENDPOINT,Flat,ObjectRepo
+1,Successfully with all optional fields and required fileds,John,Doe,2000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+2,Successfully with depositPaid = true,John,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+3,Successfully with depositPaid = false,John,Doe,1000,false,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+4,Successfully with all required fields are empty,N/A,N/A,N/A,N/A,N/A,N/A,N/A,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+5,Successfully with firstName = empty,N/A,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+6,Successfully firstName = Special Character,#@()*^%$,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+7,Successfully with lastName = empty,John,N/A,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+8,Successfully with lastName = Special Character,John,#@()*^%$,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+9,Successfully with totalPrice = empty,John,Doe,N/A,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+10,Successfully with totalPrice = Special Character,John,Doe,#@()*^%$,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+11,Successfully with totalPrice = Numberic (Float),John,Doe,1000.23,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+12,Successfully with depositPaid = empty,John,Doe,1000,N/A,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+13,Successfully with depositPaid = Numberic (Float),John,Doe,1000,123.34,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+14,Successfully with checkIn = empty,John,Doe,1000,true,N/A,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+15,Successfully with incorrect date time format checkin date,John,Doe,1000,true,20-10-2025,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+16,Successfully with checkin date is greater than checkout date,John,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+17,Successfully with checkIn = empty,John,Doe,1000,true,2025-10-20,N/A,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+18,Successfully with incorrect date time format checkin date,John,Doe,1000,true,2025-10-20,21-10-2025,Breakfast,d5e3c02178b5a5d,/booking,OK,BoM/BoM
+19,Error with firstName = null,null,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+20,Error with firstName is removed,removed,Doe,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+21,Error with lastName = null,Jane,null,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+22,Error with lastName is removed,Jane,removed,1000,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+23,Error with totalPrice = null,Jane,Doe,null,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+24,Error with totalPrice is removed,Jane,Doe,removed,true,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+25,Error with depositPaid = null,Jane,Doe,1000,null,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+26,Error with depositPaid is removed,Jane,Doe,1000,removed,2025-10-20,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+27,Error with checkIn = null,Jane,Doe,1000,true,null,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+28,Error with checkIn is removed,Jane,Doe,1000,true,removed,2025-10-21,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+29,Error with checkIn = null,Jane,Doe,1000,true,2025-10-20,null,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+30,Error with checkIn is removed,Jane,Doe,1000,true,2025-10-20,removed,Breakfast,d5e3c02178b5a5d,/booking,Bad Request,BoM/BoM
+31,Error with missing AUTHEN,Jane,Nguyen,2000,true,2025-10-20,2025-10-21,Breakfast,N/A,/booking,Forbidden,BoM/BoM
+32,Error with AUTHEN contains special character,Jane,Nguyen,2000,true,2025-10-20,2025-10-21,Breakfast,4edd10093725b2b#@()*^%$,/booking,Forbidden,BoM/BoM
+33,Error with expired AUTHEN,Jane,Nguyen,2000,true,2025-10-20,2025-10-21,Breakfast,2571d7696f02ae7,/booking,Forbidden,BoM/BoM

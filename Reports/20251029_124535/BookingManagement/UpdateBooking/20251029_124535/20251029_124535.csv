@@ -1,0 +1,563 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+UpdateBooking,,,,29-10-2025 12:45:37,29-10-2025 12:46:53,1m - 15.530s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with all optional fields and required fileds,,,,29-10-2025 12:45:38,29-10-2025 12:45:42,4.697s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with all optional fields and required fileds"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:38,29-10-2025 12:45:38,0.025s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:38,29-10-2025 12:45:38,0.012s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:38,29-10-2025 12:45:40,2.611s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:40,29-10-2025 12:45:40,0.009s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:40,29-10-2025 12:45:40,0.007s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:40,29-10-2025 12:45:41,0.289s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:41,29-10-2025 12:45:41,0.009s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:41,29-10-2025 12:45:41,0.098s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:41,29-10-2025 12:45:41,0.414s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:41,29-10-2025 12:45:42,1.024s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = true,,,,29-10-2025 12:45:42,29-10-2025 12:45:45,2.387s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d true"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:42,29-10-2025 12:45:42,0.002s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:42,29-10-2025 12:45:42,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:42,29-10-2025 12:45:43,0.768s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:43,29-10-2025 12:45:43,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:43,29-10-2025 12:45:43,0.004s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:43,29-10-2025 12:45:43,0.315s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:43,29-10-2025 12:45:43,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:43,29-10-2025 12:45:43,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:43,29-10-2025 12:45:44,0.365s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:44,29-10-2025 12:45:45,0.915s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = false,,,,29-10-2025 12:45:45,29-10-2025 12:45:47,2.299s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""false"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d false"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:45,29-10-2025 12:45:45,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:45,29-10-2025 12:45:45,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:45,29-10-2025 12:45:45,0.708s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:45,29-10-2025 12:45:45,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:45,29-10-2025 12:45:45,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:45,29-10-2025 12:45:46,0.278s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:46,29-10-2025 12:45:46,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:46,29-10-2025 12:45:46,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:46,29-10-2025 12:45:46,0.367s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:46,29-10-2025 12:45:47,0.927s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with all required fields are empty,,,,29-10-2025 12:45:47,29-10-2025 12:45:49,2.365s,PASSED
+"DATA BINDING - {""lastName"":""N/A"",""totalPrice"":""N/A"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""N/A"",""firstName"":""N/A"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""N/A"",""TestCase"":""Successfully with all required fields are empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""N/A"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""N/A""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:47,29-10-2025 12:45:47,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:47,29-10-2025 12:45:47,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:47,29-10-2025 12:45:48,0.746s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.285s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.004s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:48,29-10-2025 12:45:48,0.378s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:48,29-10-2025 12:45:49,0.919s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with firstName = empty,,,,29-10-2025 12:45:49,29-10-2025 12:45:52,2.309s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""N/A"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with firstName \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:49,29-10-2025 12:45:49,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:49,29-10-2025 12:45:49,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:49,29-10-2025 12:45:50,0.694s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:50,29-10-2025 12:45:50,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:50,29-10-2025 12:45:50,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:50,29-10-2025 12:45:50,0.293s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:50,29-10-2025 12:45:50,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:50,29-10-2025 12:45:50,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:50,29-10-2025 12:45:51,0.372s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:51,29-10-2025 12:45:52,0.936s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully firstName = Special Character,,,,29-10-2025 12:45:52,29-10-2025 12:45:54,2.272s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""#@()*^%$"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully firstName \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:52,29-10-2025 12:45:52,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:52,29-10-2025 12:45:52,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:52,29-10-2025 12:45:52,0.696s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:52,29-10-2025 12:45:52,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:52,29-10-2025 12:45:52,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:52,29-10-2025 12:45:53,0.284s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:53,29-10-2025 12:45:53,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:53,29-10-2025 12:45:53,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:53,29-10-2025 12:45:53,0.352s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:53,29-10-2025 12:45:54,0.925s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with lastName = empty,,,,29-10-2025 12:45:54,29-10-2025 12:45:56,2.304s,PASSED
+"DATA BINDING - {""lastName"":""N/A"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with lastName \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:54,29-10-2025 12:45:54,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:54,29-10-2025 12:45:54,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:54,29-10-2025 12:45:55,0.688s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:55,29-10-2025 12:45:55,0.355s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:55,29-10-2025 12:45:56,0.949s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with lastName = Special Character,,,,29-10-2025 12:45:56,29-10-2025 12:45:59,2.391s,PASSED
+"DATA BINDING - {""lastName"":""#@()*^%$"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with lastName \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:56,29-10-2025 12:45:56,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:56,29-10-2025 12:45:56,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:56,29-10-2025 12:45:57,0.790s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:57,29-10-2025 12:45:57,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:57,29-10-2025 12:45:57,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:57,29-10-2025 12:45:57,0.318s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:45:57,29-10-2025 12:45:57,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:45:57,29-10-2025 12:45:57,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:45:57,29-10-2025 12:45:58,0.346s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:45:58,29-10-2025 12:45:59,0.925s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = empty,,,,29-10-2025 12:45:59,29-10-2025 12:46:01,2.277s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""N/A"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:45:59,29-10-2025 12:45:59,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:45:59,29-10-2025 12:45:59,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:45:59,29-10-2025 12:45:59,0.703s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:45:59,29-10-2025 12:45:59,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:45:59,29-10-2025 12:45:59,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:45:59,29-10-2025 12:46:00,0.291s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:00,29-10-2025 12:46:00,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:00,29-10-2025 12:46:00,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:00,29-10-2025 12:46:00,0.360s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:00,29-10-2025 12:46:01,0.911s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = Special Character,,,,29-10-2025 12:46:01,29-10-2025 12:46:03,2.323s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""#@()*^%$"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:01,29-10-2025 12:46:01,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:01,29-10-2025 12:46:01,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:01,29-10-2025 12:46:02,0.735s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.005s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:02,29-10-2025 12:46:02,0.365s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:02,29-10-2025 12:46:03,0.920s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = Numberic (Float),,,,29-10-2025 12:46:03,29-10-2025 12:46:06,2.338s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000.23"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d Numberic (Float)"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:03,29-10-2025 12:46:03,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:03,29-10-2025 12:46:03,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:03,29-10-2025 12:46:04,0.710s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:04,29-10-2025 12:46:04,0.004s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:04,29-10-2025 12:46:04,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:04,29-10-2025 12:46:04,0.290s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:04,29-10-2025 12:46:04,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:04,29-10-2025 12:46:04,0.004s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:04,29-10-2025 12:46:05,0.375s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:05,29-10-2025 12:46:06,0.918s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = empty,,,,29-10-2025 12:46:06,29-10-2025 12:46:08,2.320s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""N/A"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:06,29-10-2025 12:46:06,0.002s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:06,29-10-2025 12:46:06,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:06,29-10-2025 12:46:06,0.714s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:06,29-10-2025 12:46:06,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:06,29-10-2025 12:46:06,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:06,29-10-2025 12:46:07,0.286s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:07,29-10-2025 12:46:07,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:07,29-10-2025 12:46:07,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:07,29-10-2025 12:46:07,0.383s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:07,29-10-2025 12:46:08,0.920s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = Numberic (Float),,,,29-10-2025 12:46:08,29-10-2025 12:46:10,2.343s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""123.34"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d Numberic (Float)"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:08,29-10-2025 12:46:08,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:08,29-10-2025 12:46:08,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:08,29-10-2025 12:46:09,0.724s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.303s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:09,29-10-2025 12:46:09,0.371s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:09,29-10-2025 12:46:10,0.929s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkIn = empty,,,,29-10-2025 12:46:10,29-10-2025 12:46:13,2.338s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""N/A"",""TestCase"":""Successfully with checkIn \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:10,29-10-2025 12:46:10,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:10,29-10-2025 12:46:10,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:10,29-10-2025 12:46:11,0.730s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:11,29-10-2025 12:46:11,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:11,29-10-2025 12:46:11,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:11,29-10-2025 12:46:11,0.289s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:11,29-10-2025 12:46:11,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:11,29-10-2025 12:46:11,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:11,29-10-2025 12:46:12,0.367s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:12,29-10-2025 12:46:13,0.935s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with incorrect date time format checkin date,,,,29-10-2025 12:46:13,29-10-2025 12:46:15,2.360s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""20-10-2025"",""TestCase"":""Successfully with incorrect date time format checkin date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:13,29-10-2025 12:46:13,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:13,29-10-2025 12:46:13,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:13,29-10-2025 12:46:14,0.722s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.288s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:14,29-10-2025 12:46:14,0.379s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:14,29-10-2025 12:46:15,0.919s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkin date is greater than checkout date,,,,29-10-2025 12:46:15,29-10-2025 12:46:17,2.323s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with checkin date is greater than checkout date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:15,29-10-2025 12:46:15,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:15,29-10-2025 12:46:15,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:15,29-10-2025 12:46:16,0.703s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.279s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:16,29-10-2025 12:46:16,0.387s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:16,29-10-2025 12:46:17,0.936s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkIn = empty,,,,29-10-2025 12:46:17,29-10-2025 12:46:20,2.337s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with checkIn \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""N/A""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:17,29-10-2025 12:46:17,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:17,29-10-2025 12:46:17,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:17,29-10-2025 12:46:18,0.698s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:18,29-10-2025 12:46:18,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:18,29-10-2025 12:46:18,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:18,29-10-2025 12:46:18,0.287s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:18,29-10-2025 12:46:18,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:18,29-10-2025 12:46:18,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:18,29-10-2025 12:46:19,0.375s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:19,29-10-2025 12:46:20,0.962s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with incorrect date time format checkin date,,,,29-10-2025 12:46:20,29-10-2025 12:46:22,2.352s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with incorrect date time format checkin date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""21-10-2025""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:20,29-10-2025 12:46:20,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:20,29-10-2025 12:46:20,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:20,29-10-2025 12:46:21,0.723s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.288s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.003s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:21,29-10-2025 12:46:21,0.388s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:21,29-10-2025 12:46:22,0.938s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with firstName = null,,,,29-10-2025 12:46:22,29-10-2025 12:46:24,1.955s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""null"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with firstName \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:22,29-10-2025 12:46:22,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:22,29-10-2025 12:46:22,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:22,29-10-2025 12:46:23,0.702s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.281s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:23,29-10-2025 12:46:23,0.001s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:23,29-10-2025 12:46:24,0.927s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with firstName is removed,,,,29-10-2025 12:46:24,29-10-2025 12:46:26,1.928s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""removed"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with firstName is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:24,29-10-2025 12:46:24,0.002s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:24,29-10-2025 12:46:24,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:24,29-10-2025 12:46:25,0.720s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:25,29-10-2025 12:46:25,0.001s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:25,29-10-2025 12:46:26,0.908s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with lastName = null,,,,29-10-2025 12:46:26,29-10-2025 12:46:28,1.916s,PASSED
+"DATA BINDING - {""lastName"":""null"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with lastName \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:26,29-10-2025 12:46:26,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:26,29-10-2025 12:46:26,0.002s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:26,29-10-2025 12:46:27,0.697s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.002s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.273s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:27,29-10-2025 12:46:27,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:27,29-10-2025 12:46:28,0.928s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with lastName is removed,,,,29-10-2025 12:46:28,29-10-2025 12:46:30,1.931s,PASSED
+"DATA BINDING - {""lastName"":""removed"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with lastName is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:28,29-10-2025 12:46:28,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:28,29-10-2025 12:46:28,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:28,29-10-2025 12:46:29,0.699s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.001s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.276s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:29,29-10-2025 12:46:29,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:29,29-10-2025 12:46:30,0.944s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with totalPrice = null,,,,29-10-2025 12:46:30,29-10-2025 12:46:32,1.946s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""null"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with totalPrice \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:30,29-10-2025 12:46:30,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:30,29-10-2025 12:46:30,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:30,29-10-2025 12:46:31,0.716s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.289s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.000s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:31,29-10-2025 12:46:31,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:31,29-10-2025 12:46:32,0.926s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with totalPrice is removed,,,,29-10-2025 12:46:32,29-10-2025 12:46:34,1.979s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""removed"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with totalPrice is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:32,29-10-2025 12:46:32,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:32,29-10-2025 12:46:32,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:32,29-10-2025 12:46:33,0.734s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.280s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:33,29-10-2025 12:46:33,0.001s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:33,29-10-2025 12:46:34,0.926s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with depositPaid = null,,,,29-10-2025 12:46:34,29-10-2025 12:46:36,1.940s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""null"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with depositPaid \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:34,29-10-2025 12:46:34,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:34,29-10-2025 12:46:34,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:34,29-10-2025 12:46:35,0.724s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.012s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.281s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:35,29-10-2025 12:46:35,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:35,29-10-2025 12:46:36,0.911s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with depositPaid is removed,,,,29-10-2025 12:46:36,29-10-2025 12:46:38,2.154s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""removed"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with depositPaid is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:36,29-10-2025 12:46:36,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:36,29-10-2025 12:46:36,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:36,29-10-2025 12:46:37,0.740s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:37,29-10-2025 12:46:37,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:37,29-10-2025 12:46:38,1.120s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn = null,,,,29-10-2025 12:46:38,29-10-2025 12:46:40,2.097s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""null"",""TestCase"":""Error with checkIn \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:38,29-10-2025 12:46:38,0.002s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:38,29-10-2025 12:46:38,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:38,29-10-2025 12:46:39,0.763s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.309s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:39,29-10-2025 12:46:39,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:39,29-10-2025 12:46:40,1.012s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn is removed,,,,29-10-2025 12:46:40,29-10-2025 12:46:42,2.088s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""removed"",""TestCase"":""Error with checkIn is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:40,29-10-2025 12:46:40,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:40,29-10-2025 12:46:40,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:40,29-10-2025 12:46:41,0.771s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.310s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:41,29-10-2025 12:46:41,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:41,29-10-2025 12:46:42,0.993s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn = null,,,,29-10-2025 12:46:42,29-10-2025 12:46:44,2.153s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with checkIn \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""null""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:42,29-10-2025 12:46:42,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:42,29-10-2025 12:46:42,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:42,29-10-2025 12:46:43,0.809s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.305s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.000s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:43,29-10-2025 12:46:43,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:43,29-10-2025 12:46:44,1.023s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn is removed,,,,29-10-2025 12:46:44,29-10-2025 12:46:46,2.103s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with checkIn is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""removed""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:44,29-10-2025 12:46:44,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:44,29-10-2025 12:46:44,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:44,29-10-2025 12:46:45,0.795s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.326s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:45,29-10-2025 12:46:45,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:45,29-10-2025 12:46:46,0.968s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with missing AUTHEN,,,,29-10-2025 12:46:46,29-10-2025 12:46:48,1.968s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""N/A"",""checkIn"":""2025-10-20"",""TestCase"":""Error with missing AUTHEN"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:46,29-10-2025 12:46:46,0.001s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:46,29-10-2025 12:46:46,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:46,29-10-2025 12:46:47,0.729s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.279s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:47,29-10-2025 12:46:47,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:47,29-10-2025 12:46:48,0.924s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with AUTHEN contains special character,,,,29-10-2025 12:46:48,29-10-2025 12:46:50,1.950s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""4edd10093725b2b#@()*^%$"",""checkIn"":""2025-10-20"",""TestCase"":""Error with AUTHEN contains special character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:48,29-10-2025 12:46:48,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:48,29-10-2025 12:46:48,0.000s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:48,29-10-2025 12:46:49,0.703s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.279s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:49,29-10-2025 12:46:49,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:49,29-10-2025 12:46:50,0.954s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with expired AUTHEN,,,,29-10-2025 12:46:50,29-10-2025 12:46:53,2.256s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""2571d7696f02ae7"",""checkIn"":""2025-10-20"",""TestCase"":""Error with expired AUTHEN"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,29-10-2025 12:46:50,29-10-2025 12:46:50,0.000s,PASSED
+common = new common.Common(),,,,29-10-2025 12:46:50,29-10-2025 12:46:50,0.001s,PASSED
+preconditionId = common.precondition(),,,,29-10-2025 12:46:50,29-10-2025 12:46:51,0.806s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,29-10-2025 12:46:51,29-10-2025 12:46:51,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,29-10-2025 12:46:51,29-10-2025 12:46:51,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,29-10-2025 12:46:51,29-10-2025 12:46:52,0.363s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,29-10-2025 12:46:52,29-10-2025 12:46:52,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,29-10-2025 12:46:52,29-10-2025 12:46:52,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,29-10-2025 12:46:52,29-10-2025 12:46:52,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,29-10-2025 12:46:52,29-10-2025 12:46:53,1.071s,PASSED

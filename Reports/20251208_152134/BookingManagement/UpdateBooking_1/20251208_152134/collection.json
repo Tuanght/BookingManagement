@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/BookingManagement/UpdateBooking_1",
+  "name": "UpdateBooking_1",
+  "reportFolder": "D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_152134\\BookingManagement\\UpdateBooking_1\\20251208_152134",
+  "startTime": 1765182099215,
+  "endTime": 1765182115612,
+  "totalPassedTestCases": "2",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "0",
+  "totalTestCases": "2",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

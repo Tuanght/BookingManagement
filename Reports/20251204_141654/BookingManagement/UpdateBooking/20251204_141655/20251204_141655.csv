@@ -1,0 +1,19 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+UpdateBooking,,,,04-12-2025 14:16:58,04-12-2025 14:17:02,4.094s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = false,,,,04-12-2025 14:16:58,04-12-2025 14:17:01,2.954s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""false"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d false"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:16:58,04-12-2025 14:16:58,0.034s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:16:58,04-12-2025 14:16:58,0.011s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:16:58,04-12-2025 14:17:01,2.402s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:17:01,04-12-2025 14:17:01,0.007s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:17:01,04-12-2025 14:17:01,0.006s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:17:01,04-12-2025 14:17:01,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:17:01,04-12-2025 14:17:01,0.010s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:17:01,04-12-2025 14:17:01,0.015s,FAILED
+,,,,,,,
+Start listener action : afterTL,,,,04-12-2025 14:17:01,04-12-2025 14:17:02,0.623s,PASSED

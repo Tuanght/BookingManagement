@@ -1,0 +1,30 @@
+{
+  "keywordFileContentHash": "F650E6297271667C72BD505E6EEEE54F",
+  "keywordClasses": [
+    {
+      "name": "common.BackgroundRunner",
+      "keywordMethods": [
+        {
+          "name": "runInBackground",
+          "parameters": [
+            {
+              "name": "runnableLogic",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "groovy.lang.Closure",
+                "unresolvedClassName": "Closure",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/**\r\n\t * Chạy một đoạn mã logic trong một luồng (thread) nền.\r\n\t * @param runnableLogic Đoạn mã (Closure) chứa logic cần chạy ngầm.\r\n\t */"
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

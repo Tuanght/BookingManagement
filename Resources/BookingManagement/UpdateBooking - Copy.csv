@@ -1,0 +1,2 @@
+﻿ID,TestCase,firstName,lastName,totalPrice,depositPaid,checkIn,checkOut,additionalNeeds,AUTHEN,ENDPOINT,Flat,ObjectRepo
+1,Successfully with all optional fields and required fileds,John,Doe,"""2000",true,2025-10-20,2025-10-21,Breakfast,b45cf3716f59579,/booking,OK,BoM/BoM

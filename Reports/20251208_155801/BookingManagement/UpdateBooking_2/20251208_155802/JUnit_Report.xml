@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="UpdateBooking_2" time="5.126" tests="1" failures="0" errors="0">
+   <testsuite name="UpdateBooking_2" tests="1" failures="0" errors="0" time="5.126" skipped="0" timestamp="2025-12-08T08:58:08.001Z" hostname="tn989 - Tuan" id="Test Suites/BookingManagement/UpdateBooking_2">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_155801\\BookingManagement\\UpdateBooking_2\\20251208_155802"/>
+         <property name="logFiles" value="D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_155801\\BookingManagement\\UpdateBooking_2\\20251208_155802\\console0.log, D:\\Wordplace\\Katalon\\TuanNM148_BookingManagement\\Reports\\20251208_155801\\BookingManagement\\UpdateBooking_2\\20251208_155802\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="userFullName" value="Nguyễn Minh Tuấn"/>
+         <property name="hostName" value="tn989 - Tuan"/>
+         <property name="hostAddress" value="10.88.51.63"/>
+         <property name="projectName" value="TuanNM148_BookingManagement"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.2.0"/>
+      </properties>
+      <testcase name="Test Cases/BookingManagement/UpdateBooking" time="4.618" classname="Test Cases/BookingManagement/UpdateBooking" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"lastName":"Doe","totalPrice":"2000","(Default) Schem...":"Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json","depositPaid":"true","firstName":"John","AUTHEN":"d5e3c02178b5a5d","checkIn":"2025-10-20","TestCase":"Successfully with all optional fields and required fileds","ObjectRepo":"BoM/BoM","additionalNeeds":"Breakfast","ENDPOINT":"/booking","Flat":"OK","checkOut":"2025-10-21"}]]></property>
+         </properties>
+         <system-out><![CDATA[08-12-2025T15:58:08 - [TEST_CASE][PASSED] - Test Cases/BookingManagement/UpdateBooking: Test Cases/BookingManagement/UpdateBooking
+
+08-12-2025T15:58:08 - [TEST_STEP][PASSED] - Start listener action : beforeTestCase: null
+
+08-12-2025T15:58:08 - [TEST_STEP][PASSED] - flatValue = getTestCaseVariables().get("Flat"): null
+
+08-12-2025T15:58:08 - [TEST_STEP][PASSED] - if (flatValue != null && trim().equals("Skip")): null
+
+08-12-2025T15:58:08 - [TEST_STEP][PASSED] - common = new bookingManagement.BookingManagementCommon(): null
+
+08-12-2025T15:58:08 - [TEST_STEP][PASSED] - preconditionId = common.precondition(): Verify element property value successfully
+
+08-12-2025T15:58:10 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_0.har
+
+08-12-2025T15:58:10 - [TEST_CASE][PASSED] - Start Test Case : Verification: Verification accomplished successfully
+
+08-12-2025T15:58:10 - [TEST_STEP][PASSED] - request = getInstance().getCurrentRequest(): null
+
+08-12-2025T15:58:10 - [TEST_STEP][PASSED] - response = getInstance().getCurrentResponse(): null
+
+08-12-2025T15:58:10 - [MESSAGE][PASSED] - Verify response successfully
+
+08-12-2025T15:58:10 - [MESSAGE][PASSED] - All validation steps have been passed
+
+08-12-2025T15:58:10 - [MESSAGE][PASSED] - Send request and verify the response successfully
+
+08-12-2025T15:58:10 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:11 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_1.har
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - requestBody = ["firstName":common.convertExcelValue(firstName), "lastName":common.convertExcelValue(lastName), "totalPrice":common.convertExcelValue(totalPrice), ... ]: null
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - requestObj = findTestObject(ObjectRepo, ["BASEURL":BASEURL, "ENDPOINT":ENDPOINT + "/" + preconditionId, "AUTHEN":common.getToken(), "requestBody":common.createJson(requestBody)]): Verify response status code successfully
+
+08-12-2025T15:58:11 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_2.har
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - response = sendRequest(requestObj): Send request successfully
+
+08-12-2025T15:58:11 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_3.har
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - logInfo("
+URL: " + BASEURL + ENDPOINT + "
+Testcase: " + com.kms.katalon.core.testcase.TestCase + "
+Request body: " + getBodyContent().getText() + "
+Response: " + response.getResponseText()): 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: class com.kms.katalon.core.testcase.TestCase
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 2000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: {"firstname":"John","lastname":"Doe","totalprice":2000,"depositpaid":true,"bookingdates":{"checkin":"2025-10-20","checkout":"2025-10-21"},"additionalneeds":"Breakfast"}
+
+08-12-2025T15:58:11 - [MESSAGE][INFO] - 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: class com.kms.katalon.core.testcase.TestCase
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 2000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: {"firstname":"John","lastname":"Doe","totalprice":2000,"depositpaid":true,"bookingdates":{"checkin":"2025-10-20","checkout":"2025-10-21"},"additionalneeds":"Breakfast"}
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - common.verifyStatusCode(Flat.toString(), response, SchemaFile): Validate with JSON Schema successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:11 - [MESSAGE][PASSED] - Validate with JSON Schema successfully
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - if (response.getStatusCode() == 200): Verify element property value successfully
+
+08-12-2025T15:58:11 - [TEST_STEP][PASSED] - common.verifyBookingById(preconditionId, requestBody): Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_4.har
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify element property value successfully
+
+08-12-2025T15:58:12 - [TEST_STEP][PASSED] - common.deleteBookingById(preconditionId): Verify response status code successfully
+
+08-12-2025T15:58:12 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_5.har
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:12 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_6.har
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Send request successfully
+
+08-12-2025T15:58:12 - [MESSAGE][PASSED] - Verify response status code successfully
+
+08-12-2025T15:58:13 - [MESSAGE][INFO] - HAR: D:\Wordplace\Katalon\TuanNM148_BookingManagement\Reports\20251208_155801\BookingManagement\UpdateBooking_2\20251208_155802\requests\main\BoM_7.har
+
+08-12-2025T15:58:13 - [TEST_CASE][PASSED] - Start Test Case : Verification: Verification accomplished successfully
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - request = getInstance().getCurrentRequest(): null
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - response = getInstance().getCurrentResponse(): null
+
+08-12-2025T15:58:13 - [MESSAGE][PASSED] - Verify response successfully
+
+08-12-2025T15:58:13 - [MESSAGE][PASSED] - All validation steps have been passed
+
+08-12-2025T15:58:13 - [MESSAGE][PASSED] - Send request and verify the response successfully
+
+08-12-2025T15:58:13 - [MESSAGE][PASSED] - Verify response status code successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[08-12-2025T15:58:08 - [TEST_SUITE][PASSED] - UpdateBooking_2: null
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - Start listener action : afterTL: null
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - println("[INFO] Test Suite kết thúc. Bắt đầu chạy background report..."): null
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - getRuntime().exec(["java", "-jar", "D:\Wordplace\Katalon\TuanNM148_BookingManagement\Include\scripts\groovy\common\Test-1.0-SNAPSHOT.jar"]): null
+
+08-12-2025T15:58:13 - [TEST_STEP][PASSED] - println("[INFO] Background report đang chạy trong nền..."): null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

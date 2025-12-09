@@ -1,0 +1,505 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+UpdateBooking,,,,04-12-2025 14:13:52,04-12-2025 14:14:30,37.481s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with all optional fields and required fileds,,,,04-12-2025 14:13:53,04-12-2025 14:13:56,2.886s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with all optional fields and required fileds"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:13:53,04-12-2025 14:13:53,0.028s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:13:53,04-12-2025 14:13:53,0.010s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:13:53,04-12-2025 14:13:55,2.331s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:13:55,04-12-2025 14:13:55,0.007s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:13:55,04-12-2025 14:13:55,0.008s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:13:55,04-12-2025 14:13:56,0.290s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.007s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.014s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = true,,,,04-12-2025 14:13:56,04-12-2025 14:13:57,0.989s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d true"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.003s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.002s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.689s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:13:56,04-12-2025 14:13:56,0.004s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:13:56,04-12-2025 14:13:57,0.272s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.004s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = false,,,,04-12-2025 14:13:57,04-12-2025 14:13:58,0.981s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""false"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d false"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.685s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.002s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:13:57,04-12-2025 14:13:57,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:13:57,04-12-2025 14:13:58,0.273s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with all required fields are empty,,,,04-12-2025 14:13:58,04-12-2025 14:13:59,0.966s,FAILED
+"DATA BINDING - {""lastName"":""N/A"",""totalPrice"":""N/A"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""N/A"",""firstName"":""N/A"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""N/A"",""TestCase"":""Successfully with all required fields are empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""N/A"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""N/A""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.677s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:13:58,04-12-2025 14:13:58,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:13:58,04-12-2025 14:13:59,0.269s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with firstName = empty,,,,04-12-2025 14:13:59,04-12-2025 14:14:00,0.955s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""N/A"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with firstName \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.678s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:13:59,04-12-2025 14:13:59,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:13:59,04-12-2025 14:14:00,0.262s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully firstName = Special Character,,,,04-12-2025 14:14:00,04-12-2025 14:14:01,0.987s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""#@()*^%$"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully firstName \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.678s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:00,04-12-2025 14:14:00,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:00,04-12-2025 14:14:01,0.276s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with lastName = empty,,,,04-12-2025 14:14:01,04-12-2025 14:14:02,0.970s,FAILED
+"DATA BINDING - {""lastName"":""N/A"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with lastName \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.001s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.686s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:01,04-12-2025 14:14:01,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:01,04-12-2025 14:14:02,0.261s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with lastName = Special Character,,,,04-12-2025 14:14:02,04-12-2025 14:14:03,0.957s,FAILED
+"DATA BINDING - {""lastName"":""#@()*^%$"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with lastName \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.659s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:02,04-12-2025 14:14:02,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:02,04-12-2025 14:14:03,0.283s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = empty,,,,04-12-2025 14:14:03,04-12-2025 14:14:04,0.951s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""N/A"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.670s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:03,04-12-2025 14:14:03,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:03,04-12-2025 14:14:04,0.267s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = Special Character,,,,04-12-2025 14:14:04,04-12-2025 14:14:05,0.940s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""#@()*^%$"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d Special Character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.655s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:04,04-12-2025 14:14:04,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:04,04-12-2025 14:14:05,0.271s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with totalPrice = Numberic (Float),,,,04-12-2025 14:14:05,04-12-2025 14:14:06,0.942s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000.23"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with totalPrice \u003d Numberic (Float)"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.001s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.665s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.003s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:05,04-12-2025 14:14:05,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:05,04-12-2025 14:14:06,0.258s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = empty,,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.974s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""N/A"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.669s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.274s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with depositPaid = Numberic (Float),,,,04-12-2025 14:14:06,04-12-2025 14:14:07,0.960s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""123.34"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with depositPaid \u003d Numberic (Float)"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:06,04-12-2025 14:14:06,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.680s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.267s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkIn = empty,,,,04-12-2025 14:14:07,04-12-2025 14:14:08,0.933s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""N/A"",""TestCase"":""Successfully with checkIn \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:07,04-12-2025 14:14:07,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:07,04-12-2025 14:14:08,0.656s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.266s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with incorrect date time format checkin date,,,,04-12-2025 14:14:08,04-12-2025 14:14:09,0.943s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""20-10-2025"",""TestCase"":""Successfully with incorrect date time format checkin date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:08,04-12-2025 14:14:08,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:08,04-12-2025 14:14:09,0.663s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.268s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkin date is greater than checkout date,,,,04-12-2025 14:14:09,04-12-2025 14:14:10,0.940s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with checkin date is greater than checkout date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:09,04-12-2025 14:14:09,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:09,04-12-2025 14:14:10,0.658s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.263s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with checkIn = empty,,,,04-12-2025 14:14:10,04-12-2025 14:14:11,0.951s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with checkIn \u003d empty"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""N/A""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:10,04-12-2025 14:14:10,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:10,04-12-2025 14:14:11,0.663s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.275s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with incorrect date time format checkin date,,,,04-12-2025 14:14:11,04-12-2025 14:14:12,0.986s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with incorrect date time format checkin date"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""21-10-2025""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:11,04-12-2025 14:14:11,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:11,04-12-2025 14:14:12,0.702s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.001s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.272s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with firstName = null,,,,04-12-2025 14:14:12,04-12-2025 14:14:13,0.957s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""null"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with firstName \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:12,04-12-2025 14:14:12,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:12,04-12-2025 14:14:13,0.663s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.002s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.262s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with firstName is removed,,,,04-12-2025 14:14:13,04-12-2025 14:14:14,0.936s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""removed"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with firstName is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:13,04-12-2025 14:14:13,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:13,04-12-2025 14:14:14,0.664s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.261s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with lastName = null,,,,04-12-2025 14:14:14,04-12-2025 14:14:15,0.934s,FAILED
+"DATA BINDING - {""lastName"":""null"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with lastName \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:14,04-12-2025 14:14:14,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:14,04-12-2025 14:14:15,0.654s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.002s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.265s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.003s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with lastName is removed,,,,04-12-2025 14:14:15,04-12-2025 14:14:16,0.944s,FAILED
+"DATA BINDING - {""lastName"":""removed"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with lastName is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:15,04-12-2025 14:14:15,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:15,04-12-2025 14:14:16,0.659s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.272s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with totalPrice = null,,,,04-12-2025 14:14:16,04-12-2025 14:14:17,0.954s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""null"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with totalPrice \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:16,04-12-2025 14:14:16,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:16,04-12-2025 14:14:17,0.672s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.001s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.271s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with totalPrice is removed,,,,04-12-2025 14:14:17,04-12-2025 14:14:18,0.944s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""removed"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with totalPrice is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:17,04-12-2025 14:14:17,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:17,04-12-2025 14:14:18,0.661s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.271s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with depositPaid = null,,,,04-12-2025 14:14:18,04-12-2025 14:14:19,1.028s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""null"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with depositPaid \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:18,04-12-2025 14:14:18,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:18,04-12-2025 14:14:19,0.758s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.260s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with depositPaid is removed,,,,04-12-2025 14:14:19,04-12-2025 14:14:20,0.960s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""removed"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with depositPaid is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:19,04-12-2025 14:14:19,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:19,04-12-2025 14:14:20,0.673s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.260s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn = null,,,,04-12-2025 14:14:20,04-12-2025 14:14:21,0.963s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""null"",""TestCase"":""Error with checkIn \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:20,04-12-2025 14:14:20,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:20,04-12-2025 14:14:21,0.678s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.275s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.001s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn is removed,,,,04-12-2025 14:14:21,04-12-2025 14:14:22,0.936s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""removed"",""TestCase"":""Error with checkIn is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:21,04-12-2025 14:14:21,0.001s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:21,04-12-2025 14:14:22,0.653s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.270s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn = null,,,,04-12-2025 14:14:22,04-12-2025 14:14:23,0.932s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with checkIn \u003d null"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""null""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:22,04-12-2025 14:14:22,0.001s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:22,04-12-2025 14:14:23,0.644s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.276s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with checkIn is removed,,,,04-12-2025 14:14:23,04-12-2025 14:14:24,0.923s,FAILED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""1000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Error with checkIn is removed"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Bad Request"",""checkOut"":""removed""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.652s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:23,04-12-2025 14:14:23,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:23,04-12-2025 14:14:24,0.259s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.002s,FAILED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with missing AUTHEN,,,,04-12-2025 14:14:24,04-12-2025 14:14:26,1.818s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""N/A"",""checkIn"":""2025-10-20"",""TestCase"":""Error with missing AUTHEN"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.647s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:24,04-12-2025 14:14:24,0.002s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:24,04-12-2025 14:14:25,0.265s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:25,04-12-2025 14:14:25,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:25,04-12-2025 14:14:25,0.002s,PASSED
+if (response.getStatusCode() == 200),,,,04-12-2025 14:14:25,04-12-2025 14:14:25,0.001s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,04-12-2025 14:14:25,04-12-2025 14:14:26,0.893s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with AUTHEN contains special character,,,,04-12-2025 14:14:26,04-12-2025 14:14:27,1.842s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""4edd10093725b2b#@()*^%$"",""checkIn"":""2025-10-20"",""TestCase"":""Error with AUTHEN contains special character"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:26,04-12-2025 14:14:26,0.000s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:26,04-12-2025 14:14:26,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:26,04-12-2025 14:14:26,0.682s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:26,04-12-2025 14:14:26,0.000s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:26,04-12-2025 14:14:26,0.003s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:26,04-12-2025 14:14:27,0.268s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.001s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.000s,PASSED
+if (response.getStatusCode() == 200),,,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.881s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Error with expired AUTHEN,,,,04-12-2025 14:14:27,04-12-2025 14:14:29,1.856s,PASSED
+"DATA BINDING - {""lastName"":""Nguyen"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""Jane"",""AUTHEN"":""2571d7696f02ae7"",""checkIn"":""2025-10-20"",""TestCase"":""Error with expired AUTHEN"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""Forbidden"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.001s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,04-12-2025 14:14:27,04-12-2025 14:14:27,0.000s,PASSED
+preconditionId = common.precondition(),,,,04-12-2025 14:14:27,04-12-2025 14:14:28,0.656s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.001s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":AUTHEN, ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.001s,PASSED
+response = sendRequest(requestObj),,Send Request,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.279s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.000s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.001s,PASSED
+if (response.getStatusCode() == 200),,,,04-12-2025 14:14:28,04-12-2025 14:14:28,0.000s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,04-12-2025 14:14:28,04-12-2025 14:14:29,0.892s,PASSED
+,,,,,,,
+Start listener action : afterTL,,,,04-12-2025 14:14:29,04-12-2025 14:14:30,0.578s,PASSED

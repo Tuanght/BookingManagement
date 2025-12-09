@@ -1,0 +1,11 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+writeDataReport,,,,08-12-2025 15:21:49,08-12-2025 15:21:55,6.263s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/writeDataReport,,,,08-12-2025 15:21:49,08-12-2025 15:21:55,5.768s,PASSED
+Start listener action : beforeTestCase,,,,08-12-2025 15:21:49,08-12-2025 15:21:49,0.022s,PASSED
+excel = new common.ExcelHelpers(),,,,08-12-2025 15:21:49,08-12-2025 15:21:49,0.011s,PASSED
+Thread.sleep(5000),,,,08-12-2025 15:21:49,08-12-2025 15:21:54,5.023s,PASSED
+"excel.createTempleteReport(""Resources/File/TestSuiteReport.xlsx"", ""TestSuite Report"")",,,,08-12-2025 15:21:54,08-12-2025 15:21:55,0.470s,PASSED
+excel.writeDataReportIntoExcel(),,,,08-12-2025 15:21:55,08-12-2025 15:21:55,0.196s,PASSED
+,,,,,,,
+Start listener action : afterTL,,,,08-12-2025 15:21:55,08-12-2025 15:21:55,0.038s,PASSED

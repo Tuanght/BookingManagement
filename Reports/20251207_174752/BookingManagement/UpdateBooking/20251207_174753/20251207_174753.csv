@@ -1,0 +1,21 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+UpdateBooking,,,,07-12-2025 17:47:56,07-12-2025 17:48:02,5.964s,PASSED
+,,,,,,,
+Test Cases/BookingManagement/UpdateBooking | Successfully with all optional fields and required fileds,,,,07-12-2025 17:47:56,07-12-2025 17:48:02,5.418s,PASSED
+"DATA BINDING - {""lastName"":""Doe"",""totalPrice"":""2000"",""(Default) Schem..."":""Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json"",""depositPaid"":""true"",""firstName"":""John"",""AUTHEN"":""d5e3c02178b5a5d"",""checkIn"":""2025-10-20"",""TestCase"":""Successfully with all optional fields and required fileds"",""ObjectRepo"":""BoM/BoM"",""additionalNeeds"":""Breakfast"",""ENDPOINT"":""/booking"",""Flat"":""OK"",""checkOut"":""2025-10-21""}",,,,,,,
+Start listener action : beforeTestCase,,,,07-12-2025 17:47:57,07-12-2025 17:47:57,0.033s,PASSED
+common = new bookingManagement.BookingManagementCommon(),,,,07-12-2025 17:47:57,07-12-2025 17:47:57,0.013s,PASSED
+preconditionId = common.precondition(),,,,07-12-2025 17:47:57,07-12-2025 17:48:00,3.168s,PASSED
+"requestBody = [""firstName"":common.convertExcelValue(firstName), ""lastName"":common.convertExcelValue(lastName), ""totalPrice"":common.convertExcelValue(totalPrice), ... ]",,,,07-12-2025 17:48:00,07-12-2025 17:48:00,0.005s,PASSED
+"requestObj = findTestObject(ObjectRepo, [""BASEURL"":BASEURL, ""ENDPOINT"":ENDPOINT + ""/"" + preconditionId, ""AUTHEN"":common.getToken(), ""requestBody"":common.createJson(requestBody)])",,Select API Object Bases On Test Data,,07-12-2025 17:48:00,07-12-2025 17:48:00,0.314s,PASSED
+response = sendRequest(requestObj),,Send Request,,07-12-2025 17:48:00,07-12-2025 17:48:00,0.286s,PASSED
+"logInfo(""
+URL: "" + BASEURL + ENDPOINT + ""
+Testcase: "" + com.kms.katalon.core.testcase.TestCase + ""
+Request body: "" + getBodyContent().getText() + ""
+Response: "" + response.getResponseText())",,Log request response,,07-12-2025 17:48:00,07-12-2025 17:48:00,0.008s,PASSED
+"common.verifyStatusCode(Flat.toString(), response, SchemaFile)",,Verify Content,,07-12-2025 17:48:00,07-12-2025 17:48:01,0.070s,PASSED
+if (response.getStatusCode() == 200),,,,07-12-2025 17:48:01,07-12-2025 17:48:01,0.373s,PASSED
+common.deleteBookingById(preconditionId),,Delete Booking,,07-12-2025 17:48:01,07-12-2025 17:48:02,0.934s,PASSED
+,,,,,,,
+Start listener action : afterTL,,,,07-12-2025 17:48:02,07-12-2025 17:48:02,0.029s,PASSED

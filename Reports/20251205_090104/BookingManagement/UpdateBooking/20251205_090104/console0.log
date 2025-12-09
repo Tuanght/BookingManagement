@@ -1,0 +1,73 @@
+2025-12-05 09:01:06.710 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/BookingManagement/UpdateBooking
+2025-12-05 09:01:06.805 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Nguyễn Minh Tuấn
+2025-12-05 09:01:06.806 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = TuanNM148_BookingManagement
+2025-12-05 09:01:06.807 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = tn989 - Tuan
+2025-12-05 09:01:06.807 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-12-05 09:01:06.807 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 10.88.51.84
+2025-12-05 09:01:06.808 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.2.0
+2025-12-05 09:01:07.267 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-12-05 09:01:07.267 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/BookingManagement/UpdateBooking
+2025-12-05 09:01:07.325 INFO  c.k.katalon.core.main.TestCaseExecutor   - TestCase = Successfully with all optional fields and required fileds
+2025-12-05 09:01:07.327 INFO  c.k.katalon.core.main.TestCaseExecutor   - firstName = John
+2025-12-05 09:01:07.327 INFO  c.k.katalon.core.main.TestCaseExecutor   - lastName = Doe
+2025-12-05 09:01:07.328 INFO  c.k.katalon.core.main.TestCaseExecutor   - totalPrice = 2000
+2025-12-05 09:01:07.328 INFO  c.k.katalon.core.main.TestCaseExecutor   - depositPaid = true
+2025-12-05 09:01:07.328 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkIn = 2025-10-20
+2025-12-05 09:01:07.328 INFO  c.k.katalon.core.main.TestCaseExecutor   - checkOut = 2025-10-21
+2025-12-05 09:01:07.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - additionalNeeds = Breakfast
+2025-12-05 09:01:07.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - ENDPOINT = /booking
+2025-12-05 09:01:07.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - Flat = OK
+2025-12-05 09:01:07.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - ObjectRepo = BoM/BoM
+2025-12-05 09:01:07.330 INFO  c.k.katalon.core.main.TestCaseExecutor   - AUTHEN = d5e3c02178b5a5d
+2025-12-05 09:01:07.343 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SchemaFile = Resources/Schema/BookingManagement/UpdateBooking/UpdateBooking.json
+2025-12-05 09:01:07.500 DEBUG testcase.UpdateBooking                   - 1: common = new bookingManagement.BookingManagementCommon()
+2025-12-05 09:01:07.517 DEBUG testcase.UpdateBooking                   - 2: preconditionId = common.precondition()
+2025-12-05 09:01:09.484 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_0.har
+2025-12-05 09:01:09.601 INFO  c.k.k.core.main.WSVerificationExecutor   - --------------------
+2025-12-05 09:01:09.601 INFO  c.k.k.core.main.WSVerificationExecutor   - START Verification
+2025-12-05 09:01:09.624 DEBUG testcase.BoM                             - 1: request = getInstance().getCurrentRequest()
+2025-12-05 09:01:09.626 DEBUG testcase.BoM                             - 2: response = getInstance().getCurrentResponse()
+2025-12-05 09:01:09.629 INFO  c.k.k.core.main.WSVerificationExecutor   - END Verification
+2025-12-05 09:01:09.989 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_1.har
+2025-12-05 09:01:10.102 DEBUG testcase.UpdateBooking                   - 3: requestBody = ["firstName":common.convertExcelValue(firstName), "lastName":common.convertExcelValue(lastName), "totalPrice":common.convertExcelValue(totalPrice), ... ]
+2025-12-05 09:01:10.110 DEBUG testcase.UpdateBooking                   - 4: requestObj = findTestObject(ObjectRepo, ["BASEURL":BASEURL, "ENDPOINT":ENDPOINT + "/" + preconditionId, "AUTHEN":common.getToken(), "requestBody":common.createJson(requestBody)])
+2025-12-05 09:01:10.432 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_2.har
+2025-12-05 09:01:10.455 DEBUG testcase.UpdateBooking                   - 5: response = sendRequest(requestObj)
+2025-12-05 09:01:10.756 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_3.har
+2025-12-05 09:01:10.758 DEBUG testcase.UpdateBooking                   - 6: logInfo("
+URL: " + BASEURL + ENDPOINT + "
+Testcase: " + com.kms.katalon.core.testcase.TestCase + "
+Request body: " + getBodyContent().getText() + "
+Response: " + response.getResponseText())
+2025-12-05 09:01:10.765 INFO  com.kms.katalon.core.util.KeywordUtil    - 
+URL: https://restful-booker.herokuapp.com/booking
+Testcase: class com.kms.katalon.core.testcase.TestCase
+Request body: {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 2000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2025-10-20",
+        "checkout": "2025-10-21"
+    },
+    "additionalneeds": "Breakfast"
+}
+Response: {"firstname":"John","lastname":"Doe","totalprice":2000,"depositpaid":true,"bookingdates":{"checkin":"2025-10-20","checkout":"2025-10-21"},"additionalneeds":"Breakfast"}
+2025-12-05 09:01:10.766 DEBUG testcase.UpdateBooking                   - 7: common.verifyStatusCode(Flat.toString(), response, SchemaFile)
+2025-12-05 09:01:10.846 DEBUG testcase.UpdateBooking                   - 8: if (response.getStatusCode() == 200)
+2025-12-05 09:01:10.847 DEBUG testcase.UpdateBooking                   - 1: common.verifyBookingById(preconditionId, requestBody)
+2025-12-05 09:01:11.158 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_4.har
+2025-12-05 09:01:11.244 DEBUG testcase.UpdateBooking                   - 9: common.deleteBookingById(preconditionId)
+2025-12-05 09:01:11.557 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_5.har
+2025-12-05 09:01:11.890 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_6.har
+2025-12-05 09:01:12.201 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: D:\Wordplace\Katalon Studio\TuanNM148_BookingManagement\Reports\20251205_090104\BookingManagement\UpdateBooking\20251205_090104\requests\main\BoM_7.har
+2025-12-05 09:01:12.259 INFO  c.k.k.core.main.WSVerificationExecutor   - --------------------
+2025-12-05 09:01:12.259 INFO  c.k.k.core.main.WSVerificationExecutor   - START Verification
+2025-12-05 09:01:12.260 DEBUG testcase.BoM                             - 1: request = getInstance().getCurrentRequest()
+2025-12-05 09:01:12.260 DEBUG testcase.BoM                             - 2: response = getInstance().getCurrentResponse()
+2025-12-05 09:01:12.261 INFO  c.k.k.core.main.WSVerificationExecutor   - END Verification
+2025-12-05 09:01:12.267 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/BookingManagement/UpdateBooking
+2025-12-05 09:01:42.984 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-12-05 09:01:42.984 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/BookingManagement/UpdateBooking
+2025-12-05 09:01:42.984 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================
